@@ -129,11 +129,11 @@ importers:
         specifier: ^2.14.1
         version: 2.14.1(supports-color@8.1.1)
       '@umijs/lint':
-        specifier: ^4.7.44
-        version: 4.7.44(eslint@8.35.0(supports-color@8.1.1))(jest@29.7.0(@types/node@26.6.4)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.4)(typescript@5.9.3)))(postcss-html@0.36.0)(postcss-less@3.1.4)(postcss-scss@2.1.1)(stylelint@14.8.2(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
+        specifier: ^4.7.46
+        version: 4.7.46(eslint@8.35.0(supports-color@8.1.1))(jest@29.7.0(@types/node@26.6.4)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.4)(typescript@5.9.3)))(postcss-html@0.36.0)(postcss-less@3.1.4)(postcss-scss@2.1.1)(stylelint@14.8.2(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
       '@umijs/max':
-        specifier: ^4.7.44
-        version: 4.7.44(@babel/core@7.29.6(supports-color@8.1.1))(@types/node@26.6.4)(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(debug@4.4.3(supports-color@8.1.1))(dva@2.5.0-beta.2(encoding@0.1.13)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(jest@29.7.0(@types/node@26.6.4)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.4)(typescript@5.9.3)))(jiti@2.7.0)(lightningcss@1.32.0)(postcss-html@0.36.0)(postcss-less@3.1.4)(postcss-scss@2.1.1)(prettier@2.8.8)(rc-field-form@2.7.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rollup@4.64.0)(sass@1.54.0)(styled-jsx@5.1.7(@babel/core@7.29.6(supports-color@8.1.1))(babel-plugin-macros@3.1.0)(react@18.3.1))(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
+        specifier: ^4.7.46
+        version: 4.7.46(@babel/core@7.29.6(supports-color@8.1.1))(@types/node@26.6.4)(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(debug@4.4.3(supports-color@8.1.1))(dva@2.5.0-beta.2(encoding@0.1.13)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(jest@29.7.0(@types/node@26.6.4)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.4)(typescript@5.9.3)))(jiti@2.7.0)(lightningcss@1.32.0)(postcss-html@0.36.0)(postcss-less@3.1.4)(postcss-scss@2.1.1)(prettier@2.8.8)(rc-field-form@2.7.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rollup@4.64.0)(sass@1.54.0)(styled-jsx@5.1.7(@babel/core@7.29.6(supports-color@8.1.1))(babel-plugin-macros@3.1.0)(react@18.3.1))(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
       cross-env:
         specifier: ^7.0.3
         version: 7.0.3
@@ -147,8 +147,8 @@ importers:
         specifier: ^5.0.0
         version: 5.0.0
       glob:
-        specifier: ^14.0.8
-        version: 14.0.8
+        specifier: ^14.0.9
+        version: 14.0.9
       jest:
         specifier: ^29.7.0
         version: 29.7.0(@types/node@26.6.4)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.4)(typescript@5.9.3))
@@ -2588,38 +2588,38 @@ packages:
     resolution: {integrity: sha512-07ny+LHRzQXepkGg6w0mFY41fVUNBrL2Roj/++7V1txKugfjm/Ci/qSND03r2RhlJhJYMcTn9AhhSSqQp0Ysyw==}
     engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0}
 
-  '@umijs/ast@4.7.44':
-    resolution: {integrity: sha512-Rqg1z0IZ3XE/uZHegYLIXEId28oShP7x8rWD8M+Ny3j8uLgmKDu8wAXf1F9YDvRkax78p1Cjoa+pufoKw/XxBg==}
+  '@umijs/ast@4.7.46':
+    resolution: {integrity: sha512-L61XYDSWHa6Ocr7cWoTtd4qSlDewaIEewKiuaOtcf1Dy4zwPftO0szDZpurjFAQLHApYhRaRj8pvb0WxeoUB2Q==}
 
-  '@umijs/babel-preset-umi@4.7.44':
-    resolution: {integrity: sha512-NdvjKmrT75Yn7uBU3qPh0jQApI+o2rJ8e9G4wqaB2VHU+XMN9U6oLHbpgWrTMZ/LRCmvlr3ovyXr2dAwBoQ/+g==}
+  '@umijs/babel-preset-umi@4.7.46':
+    resolution: {integrity: sha512-GxmYzacjOyrzL2XbqhMWK0Co06me6sfXHrDV6WeuqXZtwDLe/CzLPBzzdK9wxp+HovZU1rVW9KsOCq8cm2F0lQ==}
 
-  '@umijs/bundler-esbuild@4.7.44':
-    resolution: {integrity: sha512-GqsJzviq0Y4isK/Be/RoD/7vX30xDpZmUNTI0V7riXJm4VQMc38foA+wU/c6VlqAB96qb68G8EC+w868rdDAuw==}
+  '@umijs/bundler-esbuild@4.7.46':
+    resolution: {integrity: sha512-NCyXD15l5vBh+QpV5Fsp6sxJnV59BFAk56uPOMwGgHog21mZ05r5RXatIC1WvkoAgCM0206E2wG1bwphEIj6TA==}
     hasBin: true
 
   '@umijs/bundler-mako@0.11.10':
     resolution: {integrity: sha512-RNop0kmMXJUOLQYp61ZW3NVdD8ikOPW0zoCmgkN+nIUVw+QKcA+9tSPEcT6Rr8id9+Ed3lMjLqktev20guRp1g==}
 
-  '@umijs/bundler-utils@4.7.44':
-    resolution: {integrity: sha512-/ld6yhww2qJ4SHD/zL7NWupx5Kgpw5jz06IfuSILHtvlyAr+EdiVTyJRLVgcWCVGx8evSm17fLVlMuK+pYV0pw==}
+  '@umijs/bundler-utils@4.7.46':
+    resolution: {integrity: sha512-ng129Qg2Jw+ME6WWtzUowWj5nVKMkSyb8wUfbh/IloRx9d1T34LVhd2Sj1vFYU4v9rM55xUAhEHU3YPLUy6XNA==}
 
-  '@umijs/bundler-utoopack@4.7.44':
-    resolution: {integrity: sha512-11iwIoop5rqYmUXnVW1tEOzzD1MY8Wi+R3fU6o9Jzo2Xk8f/AYd/nljTqo0CFR837IUeI9TJJJl3jR8all7gUg==}
+  '@umijs/bundler-utoopack@4.7.46':
+    resolution: {integrity: sha512-KSud7+FRJLZ6fb62ZFdeXRnT01G9fU+nMYAkRN4O7ujk1N7br1ejp8XBqBE38q/RX5VSd8/56bfjbGEnxw5+qQ==}
 
-  '@umijs/bundler-vite@4.7.44':
-    resolution: {integrity: sha512-9SKrA4r3BXZWlWKq+S+SsrkecOeBclONSDl/zvND5TwWYVp9Uj1K0vy3kHzcBCrNA02kpDIU55KMJ+PAb3yH2A==}
+  '@umijs/bundler-vite@4.7.46':
+    resolution: {integrity: sha512-D8BMu40ImZsQDrGkxKfFvwSdw0+abjmDYedeSKNipYzF0SeH7yMU6jCUOelYDtDHwxlENnnfXO7MuiAD9Vikzg==}
     hasBin: true
 
-  '@umijs/bundler-webpack@4.7.44':
-    resolution: {integrity: sha512-T/QqX7Fd5WB7z2oN7wE9dUbY4WmH44RYHXIapDq2EynIh0nBpMwteZHcD65n5zE/aEC/5DBgquSqbp8WDkg9xw==}
+  '@umijs/bundler-webpack@4.7.46':
+    resolution: {integrity: sha512-JsEcSWZ4j9bMlnCDGxohmX+FwRPyd0SXTRDsXIhhBNT0CScbBHwust90N/Zr3o3QjHx6J+StfrbnczfTkt+5ew==}
     hasBin: true
 
   '@umijs/case-sensitive-paths-webpack-plugin@1.0.1':
     resolution: {integrity: sha512-kDKJ8yTarxwxGJDInG33hOpaQRZ//XpNuuznQ/1Mscypw6kappzFmrBr2dOYave++K7JHouoANF354UpbEQw0Q==}
 
-  '@umijs/core@4.7.44':
-    resolution: {integrity: sha512-xdoj0jkfnY2u1JBG8SFQISrD9rTRRfUcVJYK/KoEyuBScZyr4QRvBp9mLJlamU7bForNd7vOVYvslv7d9jzFmg==}
+  '@umijs/core@4.7.46':
+    resolution: {integrity: sha512-o/EdCk6hHEI4KtpqXCN+2IopWZWmSopMh2ZEqAjjQKqLquYdP5lM/YnZg8/iX2uUh5vdQ8RPE8IaSBW7Fh4tVg==}
 
   '@umijs/did-you-know@1.0.4':
     resolution: {integrity: sha512-eAHGNRZe9b7nOXINBIWNga/Nh0LWyTILXtFVcEDiJBXhehUi5OtpPHnA18KCgfmsOFxYPt5fzdumHTYQKm92Vw==}
@@ -2631,8 +2631,8 @@ packages:
   '@umijs/history@5.3.1':
     resolution: {integrity: sha512-/e0cEGrR2bIWQD7pRl3dl9dcyRGeC9hoW0OCvUTT/hjY0EfUrkd6G8ZanVghPMpDuY5usxq9GVcvrT8KNXLWvA==}
 
-  '@umijs/lint@4.7.44':
-    resolution: {integrity: sha512-4HtQaDOFcuH7q7CVzpCQGRwALIaclDdX56pAUUkxpAqoenOkMCpNPK4hr27lINA4L97gY4LDx/b4J7Bf5y/CIg==}
+  '@umijs/lint@4.7.46':
+    resolution: {integrity: sha512-CcBEswfYJhRGxruopZOzh0qgY4S790hDmFTBBcDzGjmBsJhC6BxYASfrfj2ROYe2ZMPJ8MpAoMduRbI+aCWCdg==}
 
   '@umijs/mako-darwin-arm64@0.11.10':
     resolution: {integrity: sha512-kCn0mJx2Hq4RIkMNIzMDOdO4JSWq120auFmSEleHkfrFFFqSWX2qgz5mR5VI7kaPH0GUh0+hwfRkjEVGysJGjA==}
@@ -2691,21 +2691,21 @@ packages:
     engines: {node: '>= 16'}
     hasBin: true
 
-  '@umijs/max@4.7.44':
-    resolution: {integrity: sha512-nOGt/zpBbnTo6l4ucQ+F8OZyRd8k3nRR3hYrxsa4Z1jzbsHRUlhefM75PV8qgUSRawPEzTkCock+50KS31fpHw==}
+  '@umijs/max@4.7.46':
+    resolution: {integrity: sha512-GCoK7vqFYBjB6H5JCTdwt+MksdgQnCbd7/bnW8hgXD4vWZ1TSJ+cdVGNT+SoB2jlid4f4HPDM6cOxnTkzqR+CQ==}
     hasBin: true
 
-  '@umijs/mfsu@4.7.44':
-    resolution: {integrity: sha512-0rjYer6a0CvxYOTKbnCbx7CAflt+9d1CGx9iSQJE1pxpqP2SaOj3WllImsl+CnevtMEr5TeETuBRKqadO3JtRA==}
+  '@umijs/mfsu@4.7.46':
+    resolution: {integrity: sha512-iDfQj3vPtfW1iUa+XkyMCoMT+8FSqe91D1uI7cutCwEkfB4ukerS/Y2IzfRD3RG6oIhW19auJmnx+rtGhM5A8w==}
 
-  '@umijs/plugin-run@4.7.44':
-    resolution: {integrity: sha512-ScZlz3sBNu335ZXRpWBlDxqY5WkLsn3/fskwGvf8QcQD6wKpSLpg4oeCSmlG8ZDIceZxgPWmIgjah9KDJaMkQQ==}
+  '@umijs/plugin-run@4.7.46':
+    resolution: {integrity: sha512-ZDnYwg+cIVUp7rzt0J0seuFxCqlBvsNSO5YAzZ4ss67HmRhQ5caD+evYNMTf+fexewvjOjPaAQz9dou0MAOGpA==}
 
-  '@umijs/plugins@4.7.44':
-    resolution: {integrity: sha512-vtnv4AbuDKmP5w4mUQyJIMNXJBIv/J3lOh8yO850jHvIkw9NFQeRO3DEF1fVMvsxXodTmRZ6y/iODFVGWH3/rQ==}
+  '@umijs/plugins@4.7.46':
+    resolution: {integrity: sha512-48KgZogy21bkAb3S1r1hs2c7+55fFg4PLchTHylPCczYMu9PAVhQuBEIrSV80ovU/j227x37SSxdHG1GT3SPPA==}
 
-  '@umijs/preset-umi@4.7.44':
-    resolution: {integrity: sha512-VTxSHcJEIgtXWhtl2WTEYykpzHo5QxiuPVktWLnANYEbWyb+FIsAMhqMmZshG8M8VMgDcZd9l+9XcqndRKmbsg==}
+  '@umijs/preset-umi@4.7.46':
+    resolution: {integrity: sha512-YgVSaP8we+XI9Qlbo4N2943aizdNxNWQ0r9TZwoEIDYgOjOzMsDtox5fKwa3CCbQBtbQycjCIyatQPsbe6TS3Q==}
 
   '@umijs/react-refresh-webpack-plugin@0.5.11':
     resolution: {integrity: sha512-RtFvB+/GmjRhpHcqNgnw8iWZpTlxOnmNxi8eDcecxMmxmSgeDj25LV0jr4Q6rOhv3GTIfVGBhkwz+khGT5tfmg==}
@@ -2733,8 +2733,8 @@ packages:
       webpack-plugin-serve:
         optional: true
 
-  '@umijs/renderer-react@4.7.44':
-    resolution: {integrity: sha512-3cvLv0FVKNODzLVMf0nvrxaGaIOwKdkPprP6C2Nn0kjXFlpHAtRrMmb9zp2FmX1dUkKeBDaZw9Fc/PMcNlllGw==}
+  '@umijs/renderer-react@4.7.46':
+    resolution: {integrity: sha512-JPyc7aUHZWn7HBwea028Phdan8/2MTnlz2ZkrW9EBde3ZojExSHZnbb2nrohKFbOde1U+B2gwhZWt8KDjvtzpA==}
     peerDependencies:
       react: '>=16.8'
       react-dom: '>=16.8'
@@ -2745,11 +2745,11 @@ packages:
   '@umijs/route-utils@4.0.3':
     resolution: {integrity: sha512-zPEcYhl1cSfkSRDzzGgoD1mDvGjxoOTJFvkn55srfgdQ3NZe2ZMCScCU6DEnOxuKP1XDVf8pqyqCDVd2+RCQIw==}
 
-  '@umijs/server@4.7.44':
-    resolution: {integrity: sha512-EIy2sD8MRtKzEK6nJLW0a/LBqhJLQYQiP23W/4Kgw9ZqImYM74q30VVCTRaMOx13Mi7U93T3RfMXP2k0p4EsTQ==}
+  '@umijs/server@4.7.46':
+    resolution: {integrity: sha512-VrP/EU7K1UZ5eIMtT1zmILS556KL6WNmU0stnaiIqW/GTHcO2RXGmcPEUXF9dQdlOye5OtyM6yxhHSN9M88WSQ==}
 
-  '@umijs/test@4.7.44':
-    resolution: {integrity: sha512-FPJ8zAVldcRKdP0YOBaRaZC3HmrF1bOAh1JtAroQaYeNaNqxnu+TdWKgc5vV/4BoUBXTEF+fm2iX2vZBjTVaqA==}
+  '@umijs/test@4.7.46':
+    resolution: {integrity: sha512-HviKe61iGoazDPZIcU2zViLoF5I1EoMEpaEqbtUgUVllIIBBbClnyXGFSQKTtFQ54RpuTFhSv8S0P1rCUUUjpw==}
 
   '@umijs/ui@3.0.1':
     resolution: {integrity: sha512-zcz37AJH0xt/6XVVbyO/hmsK9Hq4vH23HZ4KYVi5A8rbM9KeJkJigTS7ELOdArawZhVNGe+h3a5Oixs4a2QsWw==}
@@ -2759,67 +2759,67 @@ packages:
     peerDependencies:
       react: '*'
 
-  '@umijs/utils@4.7.44':
-    resolution: {integrity: sha512-1dP/HbMzmEsIWoLvDcwX6MrUJvtDpJ6oWoCgkhP15g3i6co2NQq7cfdZbUNT40OtzATIa/1KKnbDMX34rvfy9A==}
+  '@umijs/utils@4.7.46':
+    resolution: {integrity: sha512-D8lz6dGJtRn43KQ/znB8kyeapQK0T+8c8QLg7qwc98/T3HWBtRn3Ry75McMsyVxC6IP43ErAHgh6kjhO8A7Hpw==}
 
   '@umijs/valtio@1.0.4':
     resolution: {integrity: sha512-2PmAU4rNQbBqrWpJ86Si9UGC23JapkYw8k7Hna6V8DHLaEYJENdp2e/IKLPHSPghzrdQtbUHSoOAUsBd4i4OzQ==}
 
-  '@umijs/zod2ts@4.7.44':
-    resolution: {integrity: sha512-oKzO8zL9YvppADrKqRo6INU5YOqzSmmy/Yy8dW8uyucPwborv2IUEXyh2RbmaE1GNTXvP5WFtxZnTGewy/Cqeg==}
+  '@umijs/zod2ts@4.7.46':
+    resolution: {integrity: sha512-fAC5DpTXhqP2vRr5m6Bnvky9JDkWVhIZw3BJANt/CmY4hPIcOuLblLy/BwuRKdJUTN+fliaIoodM8PvRUdu/mw==}
 
-  '@utoo/pack-darwin-arm64@1.6.12':
-    resolution: {integrity: sha512-M+tgrOX/G141ql6QZz6R1hAT9y8giovNWIJDF73qHrKvoTbqiilXM6RNcea14Xt2G7IY7sZ1oeAzAIkq3tvlQw==}
+  '@utoo/pack-darwin-arm64@1.6.19':
+    resolution: {integrity: sha512-9TUpjhe46iRCCazfHrIB10SbNl89H4sofDKYSYJnbsp2YovpX66dzEXsXm8GFpXtlcvv0yKspII2jAEuTf8sFA==}
     engines: {node: '>= 20'}
     cpu: [arm64]
     os: [darwin]
 
-  '@utoo/pack-darwin-x64@1.6.12':
-    resolution: {integrity: sha512-D53XQ8ZPwDphvZkW4qqvM2zAnjIALK7oVXcCmkW8sRDwVkCWWeMCAKP+g/ISr/A3ZV9HA81ci1YbiM1Hi85KFw==}
+  '@utoo/pack-darwin-x64@1.6.19':
+    resolution: {integrity: sha512-ZfrS2fTD9PiLPkCYsBKDYt0vNO0/yFcwS02/SEz8FIFrtEuNJMcEtbrhTi3Y7tOkPo4teV86UgZDZRDv7XeeHg==}
     engines: {node: '>= 20'}
     cpu: [x64]
     os: [darwin]
 
-  '@utoo/pack-linux-arm64-gnu@1.6.12':
-    resolution: {integrity: sha512-Z1MYgWK7PQ9j1Uq8Ig/tY3VIW0oQ5B8+IkSwobwJmTPDNyREUl58BFbq9ZsiYqdMy7CQMcVxt4IAth9V0s+AuQ==}
+  '@utoo/pack-linux-arm64-gnu@1.6.19':
+    resolution: {integrity: sha512-9LeBZLU1ZT0To9kooEplAy/4m/T8+L1N584l/J8ITUfsFpra75Ybl8flpkNEf30BQX1UtjvXrA3ABuXene1M0Q==}
     engines: {node: '>= 20'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@utoo/pack-linux-arm64-musl@1.6.12':
-    resolution: {integrity: sha512-3g9cYt+poUGaIOL/5IwavadpN2hTd/hl7PpLfov7fhIFVvV9613RoPFyU78G2+WFeGjt6oDRDeGN1UbGiufEWw==}
+  '@utoo/pack-linux-arm64-musl@1.6.19':
+    resolution: {integrity: sha512-NWwjy/o3Ron6B6hzuWcS1pcSwsVgwZEAXhH1kjZi6LxNTFttxspFXjaxB4fnEuedtdUhLyKJMNiMSlbV1PLzwQ==}
     engines: {node: '>= 20'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@utoo/pack-linux-x64-gnu@1.6.12':
-    resolution: {integrity: sha512-G3YVez2RrtyUHHo/CdmNSnWR8V5XYsNTef14v7G+H78nqNcaS+QuWs7I5WlgNJ4AwJN3VjTw3mka2mXxuPXr5g==}
+  '@utoo/pack-linux-x64-gnu@1.6.19':
+    resolution: {integrity: sha512-om8ZKvF2T7v57ma6ixi3j7tC/PIjBwXbEOjFPZwuRmkXYR5wCUZ01YENq2IMCyESvqaYv9ox+6sNrdFnWNZubA==}
     engines: {node: '>= 20'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@utoo/pack-linux-x64-musl@1.6.12':
-    resolution: {integrity: sha512-qZrL0cKbqqhevdvE1Zj3EFJp9nyZAt8lXjy86D+onAp/Ln20CdDH8lFLr8crq/1L02+JFR1VCyF//5c3MwMLTw==}
+  '@utoo/pack-linux-x64-musl@1.6.19':
+    resolution: {integrity: sha512-yqYnJ30T7S8E55lK4WkH5K5bGqcAEHuK5dvqFeujEwZK3jbOm2sMPR7uxiMDpM+m2LFEGt4qdbzu+bn64aqaYA==}
     engines: {node: '>= 20'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@utoo/pack-shared@1.6.12':
-    resolution: {integrity: sha512-XA/A0r34/vcVBi900CavOA5p8IopuFwKXfo2KxsoNTsnO/ZiFMgDwP8HAkaedm9odG4unsC4+VxNpG1vcKsmLA==}
+  '@utoo/pack-shared@1.6.19':
+    resolution: {integrity: sha512-v2QtJZmaQ/xvy7cqWp36UW+Bx1LKPEwFjw6wPr0SIU6LA/ZQHoE7AxpC1ec0OEZE09CyfpZjMXc61hVlor4X1g==}
     engines: {node: '>= 20'}
 
-  '@utoo/pack-win32-x64-msvc@1.6.12':
-    resolution: {integrity: sha512-A6oWoggmL8EMP8ovd2QDu3mLloxjZoKs1+/x1oPBAUEbF6IM7TekCtpoORSXrtMoKyGKYW5SD0S9FvDpMjitww==}
+  '@utoo/pack-win32-x64-msvc@1.6.19':
+    resolution: {integrity: sha512-yRbTyT/GLFqpqSmUcIxF2MWhziVayzrUjeLosyLaeE1RP7Coqx5cqCq23zzGuPeuZbTo1YfpkKZ7dAXj+/M/8Q==}
     engines: {node: '>= 20'}
     cpu: [x64]
     os: [win32]
 
-  '@utoo/pack@1.6.12':
-    resolution: {integrity: sha512-rFG3ddv8eJe/M5mFq03Vhi3OysVYupdCv2lNhPXpQ0D7jkVXCKrWwA4eoN8WNmQUtEV3Rsoxr+4yBU7S1Hi4nw==}
+  '@utoo/pack@1.6.19':
+    resolution: {integrity: sha512-b/He/bEvgIEj9x2jgqsxHa7D9HO+k+6x7mEybrE69CupepCDYwyBx/nhh+6y/8a14LJOdMHB/cKpqub5piwF9Q==}
     engines: {node: '>= 20'}
     peerDependencies:
       less: ^4.0.0
@@ -4671,8 +4671,8 @@ packages:
     resolution: {integrity: sha512-OwXjVP2svY5EyLY75Vek96C8qK43gqrt4xsZ+qSILdnaEiJPXkd62mcfUSNx/TQErQRdu5uM5kF67sfONragKw==}
     engines: {node: 18 || 20 || >=22}
 
-  glob@14.0.8:
-    resolution: {integrity: sha512-w68coPgTFGTQL94gtdcEn5pStLRCySYfa4ixIAjvGPBt5mAsLGc4idY61sWUiy8SO3EfZ10UPzAgcnSikzYh7g==}
+  glob@14.0.9:
+    resolution: {integrity: sha512-b/6Wnp44YaDWEjgsUduPeOq2X/1/ZvhRpSOwKI5+QpCtLKGpCydMXuQDcmiqFOVosTOoI+g7vXwZrmpz9bU9Lw==}
     engines: {node: 18 || 20 || >=22}
 
   glob@7.2.3:
@@ -8417,8 +8417,8 @@ packages:
     engines: {node: '>=14.17'}
     hasBin: true
 
-  umi@4.7.44:
-    resolution: {integrity: sha512-KzidPPhra0HsDts7H3wEoaStKF0DwyHG/V+7m1pqpYK9ME5As18BSb6YKaOKOBohkq3yjDQdGZO0S1ZIgs+/Sg==}
+  umi@4.7.46:
+    resolution: {integrity: sha512-80OjZXDO33Q2ObjVqH1KiyvXTcTeEaFIqk+Z1WTjBnfjTKrybDV2RHUxVmUQmKR3+8e4vr3jUwjv/5rFgsmv0A==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -11792,26 +11792,26 @@ snapshots:
       '@typescript-eslint/types': 5.62.0
       eslint-visitor-keys: 3.4.3
 
-  '@umijs/ast@4.7.44(supports-color@8.1.1)':
+  '@umijs/ast@4.7.46(supports-color@8.1.1)':
     dependencies:
-      '@umijs/bundler-utils': 4.7.44(supports-color@8.1.1)
+      '@umijs/bundler-utils': 4.7.46(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
-  '@umijs/babel-preset-umi@4.7.44(supports-color@8.1.1)':
+  '@umijs/babel-preset-umi@4.7.46(supports-color@8.1.1)':
     dependencies:
       '@babel/runtime': 7.29.10
       '@bloomberg/record-tuple-polyfill': 0.0.4
-      '@umijs/bundler-utils': 4.7.44(supports-color@8.1.1)
-      '@umijs/utils': 4.7.44
+      '@umijs/bundler-utils': 4.7.46(supports-color@8.1.1)
+      '@umijs/utils': 4.7.46
       core-js: 3.34.0
     transitivePeerDependencies:
       - supports-color
 
-  '@umijs/bundler-esbuild@4.7.44(supports-color@8.1.1)':
+  '@umijs/bundler-esbuild@4.7.46(supports-color@8.1.1)':
     dependencies:
-      '@umijs/bundler-utils': 4.7.44(supports-color@8.1.1)
-      '@umijs/utils': 4.7.44
+      '@umijs/bundler-utils': 4.7.46(supports-color@8.1.1)
+      '@umijs/utils': 4.7.46
       enhanced-resolve: 5.9.3
       postcss: 8.5.28
       postcss-flexbugs-fixes: 5.0.2(postcss@8.5.28)
@@ -11821,7 +11821,7 @@ snapshots:
 
   '@umijs/bundler-mako@0.11.10(postcss@8.5.28)(sass@1.54.0)(supports-color@8.1.1)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))':
     dependencies:
-      '@umijs/bundler-utils': 4.7.44(supports-color@8.1.1)
+      '@umijs/bundler-utils': 4.7.46(supports-color@8.1.1)
       '@umijs/mako': 0.11.10(postcss@8.5.28)(sass@1.54.0)(supports-color@8.1.1)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
       chalk: 4.1.2
       compression: 1.8.2(supports-color@8.1.1)
@@ -11843,9 +11843,9 @@ snapshots:
       - typescript
       - webpack
 
-  '@umijs/bundler-utils@4.7.44(supports-color@8.1.1)':
+  '@umijs/bundler-utils@4.7.46(supports-color@8.1.1)':
     dependencies:
-      '@umijs/utils': 4.7.44
+      '@umijs/utils': 4.7.46
       esbuild: 0.28.2
       regenerate: 1.5.0
       regenerate-unicode-properties: 10.1.1
@@ -11853,11 +11853,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@umijs/bundler-utoopack@4.7.44(styled-jsx@5.1.7(@babel/core@7.29.6(supports-color@8.1.1))(babel-plugin-macros@3.1.0)(react@18.3.1))(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))':
+  '@umijs/bundler-utoopack@4.7.46(styled-jsx@5.1.7(@babel/core@7.29.6(supports-color@8.1.1))(babel-plugin-macros@3.1.0)(react@18.3.1))(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))':
     dependencies:
-      '@umijs/bundler-utils': 4.7.44(supports-color@8.1.1)
-      '@umijs/bundler-webpack': 4.7.44(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
-      '@utoo/pack': 1.6.12(less-loader@11.1.0(less@4.1.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4)))(less@4.1.3)(postcss@8.5.28)(resolve-url-loader@5.0.0)(sass-loader@13.2.0(sass@1.54.0)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4)))(sass@1.54.0)(styled-jsx@5.1.7(@babel/core@7.29.6(supports-color@8.1.1))(babel-plugin-macros@3.1.0)(react@18.3.1))
+      '@umijs/bundler-utils': 4.7.46(supports-color@8.1.1)
+      '@umijs/bundler-webpack': 4.7.46(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
+      '@utoo/pack': 1.6.19(less-loader@11.1.0(less@4.1.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4)))(less@4.1.3)(postcss@8.5.28)(resolve-url-loader@5.0.0)(sass-loader@13.2.0(sass@1.54.0)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4)))(sass@1.54.0)(styled-jsx@5.1.7(@babel/core@7.29.6(supports-color@8.1.1))(babel-plugin-macros@3.1.0)(react@18.3.1))
       compression: 1.8.2(supports-color@8.1.1)
       connect-history-api-fallback: 2.0.0
       cors: 2.8.6
@@ -11886,12 +11886,12 @@ snapshots:
       - webpack-hot-middleware
       - webpack-plugin-serve
 
-  '@umijs/bundler-vite@4.7.44(@types/node@26.6.4)(jiti@2.7.0)(lightningcss@1.32.0)(postcss@8.5.28)(rollup@4.64.0)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))':
+  '@umijs/bundler-vite@4.7.46(@types/node@26.6.4)(jiti@2.7.0)(lightningcss@1.32.0)(postcss@8.5.28)(rollup@4.64.0)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))':
     dependencies:
       '@svgr/core': 6.5.1(supports-color@8.1.1)
-      '@umijs/bundler-utils': 4.7.44(supports-color@8.1.1)
-      '@umijs/bundler-webpack': 4.7.44(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
-      '@umijs/utils': 4.7.44
+      '@umijs/bundler-utils': 4.7.46(supports-color@8.1.1)
+      '@umijs/bundler-webpack': 4.7.46(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
+      '@umijs/utils': 4.7.46
       '@vitejs/plugin-react': 5.2.0(supports-color@8.1.1)(vite@7.3.8(@types/node@26.6.4)(jiti@2.7.0)(less@4.1.3)(lightningcss@1.32.0)(terser@5.51.3))
       core-js: 3.34.0
       less: 4.1.3
@@ -11923,18 +11923,18 @@ snapshots:
       - webpack-plugin-serve
       - yaml
 
-  '@umijs/bundler-webpack@4.7.44(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))':
+  '@umijs/bundler-webpack@4.7.46(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))':
     dependencies:
       '@svgr/core': 6.5.1(supports-color@8.1.1)
       '@svgr/plugin-jsx': 6.5.1(@svgr/core@6.5.1(supports-color@8.1.1))(supports-color@8.1.1)
       '@svgr/plugin-svgo': 6.5.1(@svgr/core@6.5.1(supports-color@8.1.1))
       '@types/hapi__joi': 17.1.9
-      '@umijs/babel-preset-umi': 4.7.44(supports-color@8.1.1)
-      '@umijs/bundler-utils': 4.7.44(supports-color@8.1.1)
+      '@umijs/babel-preset-umi': 4.7.46(supports-color@8.1.1)
+      '@umijs/bundler-utils': 4.7.46(supports-color@8.1.1)
       '@umijs/case-sensitive-paths-webpack-plugin': 1.0.1
-      '@umijs/mfsu': 4.7.44(supports-color@8.1.1)
+      '@umijs/mfsu': 4.7.46(supports-color@8.1.1)
       '@umijs/react-refresh-webpack-plugin': 0.5.11(react-refresh@0.14.0)(type-fest@0.21.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
-      '@umijs/utils': 4.7.44
+      '@umijs/utils': 4.7.46
       cors: 2.8.6
       css-loader: 6.7.1(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
       es5-imcompatible-versions: 0.1.90
@@ -11959,10 +11959,10 @@ snapshots:
 
   '@umijs/case-sensitive-paths-webpack-plugin@1.0.1': {}
 
-  '@umijs/core@4.7.44(supports-color@8.1.1)':
+  '@umijs/core@4.7.46(supports-color@8.1.1)':
     dependencies:
-      '@umijs/bundler-utils': 4.7.44(supports-color@8.1.1)
-      '@umijs/utils': 4.7.44
+      '@umijs/bundler-utils': 4.7.46(supports-color@8.1.1)
+      '@umijs/utils': 4.7.46
     transitivePeerDependencies:
       - supports-color
 
@@ -12010,14 +12010,14 @@ snapshots:
       '@babel/runtime': 7.29.10
       query-string: 6.14.1
 
-  '@umijs/lint@4.7.44(eslint@8.35.0(supports-color@8.1.1))(jest@29.7.0(@types/node@26.6.4)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.4)(typescript@5.9.3)))(postcss-html@0.36.0)(postcss-less@3.1.4)(postcss-scss@2.1.1)(stylelint@14.8.2(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)':
+  '@umijs/lint@4.7.46(eslint@8.35.0(supports-color@8.1.1))(jest@29.7.0(@types/node@26.6.4)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.4)(typescript@5.9.3)))(postcss-html@0.36.0)(postcss-less@3.1.4)(postcss-scss@2.1.1)(stylelint@14.8.2(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)':
     dependencies:
       '@babel/core': 7.29.6(supports-color@8.1.1)
       '@babel/eslint-parser': 7.23.3(@babel/core@7.29.6(supports-color@8.1.1))(eslint@8.35.0(supports-color@8.1.1))
       '@stylelint/postcss-css-in-js': 0.38.0(postcss-syntax@0.36.2)(postcss@8.5.28)(supports-color@8.1.1)
       '@typescript-eslint/eslint-plugin': 5.62.0(@typescript-eslint/parser@5.62.0(eslint@8.35.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint@8.35.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
       '@typescript-eslint/parser': 5.62.0(eslint@8.35.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
-      '@umijs/babel-preset-umi': 4.7.44(supports-color@8.1.1)
+      '@umijs/babel-preset-umi': 4.7.46(supports-color@8.1.1)
       eslint-plugin-jest: 27.2.3(@typescript-eslint/eslint-plugin@5.62.0(@typescript-eslint/parser@5.62.0(eslint@8.35.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint@8.35.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint@8.35.0(supports-color@8.1.1))(jest@29.7.0(@types/node@26.6.4)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.4)(typescript@5.9.3)))(supports-color@8.1.1)(typescript@5.9.3)
       eslint-plugin-react: 7.33.2(eslint@8.35.0(supports-color@8.1.1))
       eslint-plugin-react-hooks: 4.6.0(eslint@8.35.0(supports-color@8.1.1))
@@ -12100,14 +12100,14 @@ snapshots:
       - typescript
       - webpack
 
-  '@umijs/max@4.7.44(@babel/core@7.29.6(supports-color@8.1.1))(@types/node@26.6.4)(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(debug@4.4.3(supports-color@8.1.1))(dva@2.5.0-beta.2(encoding@0.1.13)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(jest@29.7.0(@types/node@26.6.4)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.4)(typescript@5.9.3)))(jiti@2.7.0)(lightningcss@1.32.0)(postcss-html@0.36.0)(postcss-less@3.1.4)(postcss-scss@2.1.1)(prettier@2.8.8)(rc-field-form@2.7.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rollup@4.64.0)(sass@1.54.0)(styled-jsx@5.1.7(@babel/core@7.29.6(supports-color@8.1.1))(babel-plugin-macros@3.1.0)(react@18.3.1))(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))':
+  '@umijs/max@4.7.46(@babel/core@7.29.6(supports-color@8.1.1))(@types/node@26.6.4)(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(debug@4.4.3(supports-color@8.1.1))(dva@2.5.0-beta.2(encoding@0.1.13)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(jest@29.7.0(@types/node@26.6.4)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.4)(typescript@5.9.3)))(jiti@2.7.0)(lightningcss@1.32.0)(postcss-html@0.36.0)(postcss-less@3.1.4)(postcss-scss@2.1.1)(prettier@2.8.8)(rc-field-form@2.7.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rollup@4.64.0)(sass@1.54.0)(styled-jsx@5.1.7(@babel/core@7.29.6(supports-color@8.1.1))(babel-plugin-macros@3.1.0)(react@18.3.1))(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))':
     dependencies:
-      '@umijs/lint': 4.7.44(eslint@8.35.0(supports-color@8.1.1))(jest@29.7.0(@types/node@26.6.4)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.4)(typescript@5.9.3)))(postcss-html@0.36.0)(postcss-less@3.1.4)(postcss-scss@2.1.1)(stylelint@14.8.2(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
-      '@umijs/plugins': 4.7.44(@babel/core@7.29.6(supports-color@8.1.1))(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(antd@4.24.16(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(debug@4.4.3(supports-color@8.1.1))(dva@2.5.0-beta.2(encoding@0.1.13)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(rc-field-form@2.7.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
+      '@umijs/lint': 4.7.46(eslint@8.35.0(supports-color@8.1.1))(jest@29.7.0(@types/node@26.6.4)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.4)(typescript@5.9.3)))(postcss-html@0.36.0)(postcss-less@3.1.4)(postcss-scss@2.1.1)(stylelint@14.8.2(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
+      '@umijs/plugins': 4.7.46(@babel/core@7.29.6(supports-color@8.1.1))(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(antd@4.24.16(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(debug@4.4.3(supports-color@8.1.1))(dva@2.5.0-beta.2(encoding@0.1.13)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(rc-field-form@2.7.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
       antd: 4.24.16(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       eslint: 8.35.0(supports-color@8.1.1)
       stylelint: 14.8.2(supports-color@8.1.1)
-      umi: 4.7.44(@babel/core@7.29.6(supports-color@8.1.1))(@types/node@26.6.4)(@types/react@18.3.31)(jiti@2.7.0)(lightningcss@1.32.0)(prettier@2.8.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rollup@4.64.0)(sass@1.54.0)(styled-jsx@5.1.7(@babel/core@7.29.6(supports-color@8.1.1))(babel-plugin-macros@3.1.0)(react@18.3.1))(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
+      umi: 4.7.46(@babel/core@7.29.6(supports-color@8.1.1))(@types/node@26.6.4)(@types/react@18.3.31)(jiti@2.7.0)(lightningcss@1.32.0)(prettier@2.8.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rollup@4.64.0)(sass@1.54.0)(styled-jsx@5.1.7(@babel/core@7.29.6(supports-color@8.1.1))(babel-plugin-macros@3.1.0)(react@18.3.1))(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
     transitivePeerDependencies:
       - '@babel/core'
       - '@rspack/core'
@@ -12154,22 +12154,22 @@ snapshots:
       - webpack-plugin-serve
       - yaml
 
-  '@umijs/mfsu@4.7.44(supports-color@8.1.1)':
+  '@umijs/mfsu@4.7.46(supports-color@8.1.1)':
     dependencies:
-      '@umijs/bundler-esbuild': 4.7.44(supports-color@8.1.1)
-      '@umijs/bundler-utils': 4.7.44(supports-color@8.1.1)
-      '@umijs/utils': 4.7.44
+      '@umijs/bundler-esbuild': 4.7.46(supports-color@8.1.1)
+      '@umijs/bundler-utils': 4.7.46(supports-color@8.1.1)
+      '@umijs/utils': 4.7.46
       enhanced-resolve: 5.9.3
       is-equal: 1.8.0
     transitivePeerDependencies:
       - supports-color
 
-  '@umijs/plugin-run@4.7.44':
+  '@umijs/plugin-run@4.7.46':
     dependencies:
-      '@umijs/utils': 4.7.44
+      '@umijs/utils': 4.7.46
       tsx: 3.12.2
 
-  '@umijs/plugins@4.7.44(@babel/core@7.29.6(supports-color@8.1.1))(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(antd@4.24.16(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(debug@4.4.3(supports-color@8.1.1))(dva@2.5.0-beta.2(encoding@0.1.13)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(rc-field-form@2.7.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))':
+  '@umijs/plugins@4.7.46(@babel/core@7.29.6(supports-color@8.1.1))(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(antd@4.24.16(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(debug@4.4.3(supports-color@8.1.1))(dva@2.5.0-beta.2(encoding@0.1.13)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(rc-field-form@2.7.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))':
     dependencies:
       '@ahooksjs/use-request': 2.8.15(react@18.3.1)
       '@ant-design/antd-theme-variable': 1.0.0
@@ -12180,7 +12180,7 @@ snapshots:
       '@tailwindcss/webpack': 4.3.3(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
       '@tanstack/react-query': 4.44.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@tanstack/react-query-devtools': 4.44.0(@tanstack/react-query@4.44.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@umijs/bundler-utils': 4.7.44(supports-color@8.1.1)
+      '@umijs/bundler-utils': 4.7.46(supports-color@8.1.1)
       '@umijs/valtio': 1.0.4(@types/react@18.3.31)(react@18.3.1)
       antd-dayjs-webpack-plugin: 1.0.6(dayjs@1.11.23)
       axios: 0.34.0(debug@4.4.3(supports-color@8.1.1))
@@ -12218,29 +12218,29 @@ snapshots:
       - supports-color
       - webpack
 
-  '@umijs/preset-umi@4.7.44(@types/node@26.6.4)(@types/react@18.3.31)(jiti@2.7.0)(lightningcss@1.32.0)(rollup@4.64.0)(sass@1.54.0)(styled-jsx@5.1.7(@babel/core@7.29.6(supports-color@8.1.1))(babel-plugin-macros@3.1.0)(react@18.3.1))(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))':
+  '@umijs/preset-umi@4.7.46(@types/node@26.6.4)(@types/react@18.3.31)(jiti@2.7.0)(lightningcss@1.32.0)(rollup@4.64.0)(sass@1.54.0)(styled-jsx@5.1.7(@babel/core@7.29.6(supports-color@8.1.1))(babel-plugin-macros@3.1.0)(react@18.3.1))(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))':
     dependencies:
       '@iconify/utils': 2.1.1(supports-color@8.1.1)
       '@stagewise/toolbar': 0.6.2
       '@svgr/core': 6.5.1(supports-color@8.1.1)
-      '@umijs/ast': 4.7.44(supports-color@8.1.1)
-      '@umijs/babel-preset-umi': 4.7.44(supports-color@8.1.1)
-      '@umijs/bundler-esbuild': 4.7.44(supports-color@8.1.1)
+      '@umijs/ast': 4.7.46(supports-color@8.1.1)
+      '@umijs/babel-preset-umi': 4.7.46(supports-color@8.1.1)
+      '@umijs/bundler-esbuild': 4.7.46(supports-color@8.1.1)
       '@umijs/bundler-mako': 0.11.10(postcss@8.5.28)(sass@1.54.0)(supports-color@8.1.1)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
-      '@umijs/bundler-utils': 4.7.44(supports-color@8.1.1)
-      '@umijs/bundler-utoopack': 4.7.44(styled-jsx@5.1.7(@babel/core@7.29.6(supports-color@8.1.1))(babel-plugin-macros@3.1.0)(react@18.3.1))(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
-      '@umijs/bundler-vite': 4.7.44(@types/node@26.6.4)(jiti@2.7.0)(lightningcss@1.32.0)(postcss@8.5.28)(rollup@4.64.0)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
-      '@umijs/bundler-webpack': 4.7.44(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
-      '@umijs/core': 4.7.44(supports-color@8.1.1)
+      '@umijs/bundler-utils': 4.7.46(supports-color@8.1.1)
+      '@umijs/bundler-utoopack': 4.7.46(styled-jsx@5.1.7(@babel/core@7.29.6(supports-color@8.1.1))(babel-plugin-macros@3.1.0)(react@18.3.1))(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
+      '@umijs/bundler-vite': 4.7.46(@types/node@26.6.4)(jiti@2.7.0)(lightningcss@1.32.0)(postcss@8.5.28)(rollup@4.64.0)(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
+      '@umijs/bundler-webpack': 4.7.46(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
+      '@umijs/core': 4.7.46(supports-color@8.1.1)
       '@umijs/did-you-know': 1.0.4
       '@umijs/history': 5.3.1
-      '@umijs/mfsu': 4.7.44(supports-color@8.1.1)
-      '@umijs/plugin-run': 4.7.44
-      '@umijs/renderer-react': 4.7.44(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
-      '@umijs/server': 4.7.44(supports-color@8.1.1)
+      '@umijs/mfsu': 4.7.46(supports-color@8.1.1)
+      '@umijs/plugin-run': 4.7.46
+      '@umijs/renderer-react': 4.7.46(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
+      '@umijs/server': 4.7.46(supports-color@8.1.1)
       '@umijs/ui': 3.0.1
-      '@umijs/utils': 4.7.44
-      '@umijs/zod2ts': 4.7.44
+      '@umijs/utils': 4.7.46
+      '@umijs/zod2ts': 4.7.46
       babel-plugin-dynamic-import-node: 2.3.3
       babel-plugin-react-compiler: 1.0.0
       click-to-react-component: 1.1.3(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -12303,11 +12303,11 @@ snapshots:
     optionalDependencies:
       type-fest: 0.21.3
 
-  '@umijs/renderer-react@4.7.44(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)':
+  '@umijs/renderer-react@4.7.46(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)':
     dependencies:
       '@babel/runtime': 7.29.10
       '@loadable/component': 5.15.2(react@18.3.1)
-      '@umijs/server': 4.7.44(supports-color@8.1.1)
+      '@umijs/server': 4.7.46(supports-color@8.1.1)
       history: 5.3.0
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
@@ -12325,9 +12325,9 @@ snapshots:
 
   '@umijs/route-utils@4.0.3': {}
 
-  '@umijs/server@4.7.44(supports-color@8.1.1)':
+  '@umijs/server@4.7.46(supports-color@8.1.1)':
     dependencies:
-      '@umijs/bundler-utils': 4.7.44(supports-color@8.1.1)
+      '@umijs/bundler-utils': 4.7.46(supports-color@8.1.1)
       history: 5.3.0
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
@@ -12335,12 +12335,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@umijs/test@4.7.44(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1)':
+  '@umijs/test@4.7.46(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/plugin-transform-modules-commonjs': 7.23.3(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1)
       '@jest/types': 27.5.1
-      '@umijs/bundler-utils': 4.7.44(supports-color@8.1.1)
-      '@umijs/utils': 4.7.44
+      '@umijs/bundler-utils': 4.7.46(supports-color@8.1.1)
+      '@umijs/utils': 4.7.46
       babel-jest: 29.7.0(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1)
       identity-obj-proxy: 3.0.0
       isomorphic-unfetch: 4.0.2
@@ -12354,7 +12354,7 @@ snapshots:
     dependencies:
       react: 18.3.1
 
-  '@umijs/utils@4.7.44':
+  '@umijs/utils@4.7.46':
     dependencies:
       chokidar: 3.5.3
       pino: 7.11.0
@@ -12366,42 +12366,42 @@ snapshots:
       - '@types/react'
       - react
 
-  '@umijs/zod2ts@4.7.44': {}
+  '@umijs/zod2ts@4.7.46': {}
 
-  '@utoo/pack-darwin-arm64@1.6.12':
+  '@utoo/pack-darwin-arm64@1.6.19':
     optional: true
 
-  '@utoo/pack-darwin-x64@1.6.12':
+  '@utoo/pack-darwin-x64@1.6.19':
     optional: true
 
-  '@utoo/pack-linux-arm64-gnu@1.6.12':
+  '@utoo/pack-linux-arm64-gnu@1.6.19':
     optional: true
 
-  '@utoo/pack-linux-arm64-musl@1.6.12':
+  '@utoo/pack-linux-arm64-musl@1.6.19':
     optional: true
 
-  '@utoo/pack-linux-x64-gnu@1.6.12':
+  '@utoo/pack-linux-x64-gnu@1.6.19':
     optional: true
 
-  '@utoo/pack-linux-x64-musl@1.6.12':
+  '@utoo/pack-linux-x64-musl@1.6.19':
     optional: true
 
-  '@utoo/pack-shared@1.6.12':
+  '@utoo/pack-shared@1.6.19':
     dependencies:
       '@babel/code-frame': 7.22.5
       picocolors: 1.1.1
 
-  '@utoo/pack-win32-x64-msvc@1.6.12':
+  '@utoo/pack-win32-x64-msvc@1.6.19':
     optional: true
 
-  '@utoo/pack@1.6.12(less-loader@11.1.0(less@4.1.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4)))(less@4.1.3)(postcss@8.5.28)(resolve-url-loader@5.0.0)(sass-loader@13.2.0(sass@1.54.0)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4)))(sass@1.54.0)(styled-jsx@5.1.7(@babel/core@7.29.6(supports-color@8.1.1))(babel-plugin-macros@3.1.0)(react@18.3.1))':
+  '@utoo/pack@1.6.19(less-loader@11.1.0(less@4.1.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4)))(less@4.1.3)(postcss@8.5.28)(resolve-url-loader@5.0.0)(sass-loader@13.2.0(sass@1.54.0)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4)))(sass@1.54.0)(styled-jsx@5.1.7(@babel/core@7.29.6(supports-color@8.1.1))(babel-plugin-macros@3.1.0)(react@18.3.1))':
     dependencies:
       '@babel/code-frame': 7.22.5
       '@hono/node-server': 2.1.6(hono@4.13.16)
       '@hono/node-ws': 1.3.1(@hono/node-server@2.1.6(hono@4.13.16))(hono@4.13.16)
       '@jridgewell/trace-mapping': 0.3.31
       '@swc/helpers': 0.5.23
-      '@utoo/pack-shared': 1.6.12
+      '@utoo/pack-shared': 1.6.19
       browserslist: 4.29.3
       domparser-rs: 0.0.7
       find-up: 4.1.0
@@ -12419,13 +12419,13 @@ snapshots:
       styled-jsx: 5.1.7(@babel/core@7.29.6(supports-color@8.1.1))(babel-plugin-macros@3.1.0)(react@18.3.1)
       ws: 8.23.0
     optionalDependencies:
-      '@utoo/pack-darwin-arm64': 1.6.12
-      '@utoo/pack-darwin-x64': 1.6.12
-      '@utoo/pack-linux-arm64-gnu': 1.6.12
-      '@utoo/pack-linux-arm64-musl': 1.6.12
-      '@utoo/pack-linux-x64-gnu': 1.6.12
-      '@utoo/pack-linux-x64-musl': 1.6.12
-      '@utoo/pack-win32-x64-msvc': 1.6.12
+      '@utoo/pack-darwin-arm64': 1.6.19
+      '@utoo/pack-darwin-x64': 1.6.19
+      '@utoo/pack-linux-arm64-gnu': 1.6.19
+      '@utoo/pack-linux-arm64-musl': 1.6.19
+      '@utoo/pack-linux-x64-gnu': 1.6.19
+      '@utoo/pack-linux-x64-musl': 1.6.19
+      '@utoo/pack-win32-x64-msvc': 1.6.19
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -14872,7 +14872,7 @@ snapshots:
       minipass: 7.1.3
       path-scurry: 3.0.0
 
-  glob@14.0.8:
+  glob@14.0.9:
     dependencies:
       minimatch: 11.0.8
       minipass: 7.1.3
@@ -19269,18 +19269,18 @@ snapshots:
 
   typescript@5.9.3: {}
 
-  umi@4.7.44(@babel/core@7.29.6(supports-color@8.1.1))(@types/node@26.6.4)(@types/react@18.3.31)(jiti@2.7.0)(lightningcss@1.32.0)(prettier@2.8.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rollup@4.64.0)(sass@1.54.0)(styled-jsx@5.1.7(@babel/core@7.29.6(supports-color@8.1.1))(babel-plugin-macros@3.1.0)(react@18.3.1))(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4)):
+  umi@4.7.46(@babel/core@7.29.6(supports-color@8.1.1))(@types/node@26.6.4)(@types/react@18.3.31)(jiti@2.7.0)(lightningcss@1.32.0)(prettier@2.8.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rollup@4.64.0)(sass@1.54.0)(styled-jsx@5.1.7(@babel/core@7.29.6(supports-color@8.1.1))(babel-plugin-macros@3.1.0)(react@18.3.1))(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4)):
     dependencies:
       '@babel/runtime': 7.29.10
-      '@umijs/bundler-utils': 4.7.44(supports-color@8.1.1)
-      '@umijs/bundler-utoopack': 4.7.44(styled-jsx@5.1.7(@babel/core@7.29.6(supports-color@8.1.1))(babel-plugin-macros@3.1.0)(react@18.3.1))(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
-      '@umijs/bundler-webpack': 4.7.44(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
-      '@umijs/core': 4.7.44(supports-color@8.1.1)
-      '@umijs/preset-umi': 4.7.44(@types/node@26.6.4)(@types/react@18.3.31)(jiti@2.7.0)(lightningcss@1.32.0)(rollup@4.64.0)(sass@1.54.0)(styled-jsx@5.1.7(@babel/core@7.29.6(supports-color@8.1.1))(babel-plugin-macros@3.1.0)(react@18.3.1))(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
-      '@umijs/renderer-react': 4.7.44(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
-      '@umijs/server': 4.7.44(supports-color@8.1.1)
-      '@umijs/test': 4.7.44(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1)
-      '@umijs/utils': 4.7.44
+      '@umijs/bundler-utils': 4.7.46(supports-color@8.1.1)
+      '@umijs/bundler-utoopack': 4.7.46(styled-jsx@5.1.7(@babel/core@7.29.6(supports-color@8.1.1))(babel-plugin-macros@3.1.0)(react@18.3.1))(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
+      '@umijs/bundler-webpack': 4.7.46(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
+      '@umijs/core': 4.7.46(supports-color@8.1.1)
+      '@umijs/preset-umi': 4.7.46(@types/node@26.6.4)(@types/react@18.3.31)(jiti@2.7.0)(lightningcss@1.32.0)(rollup@4.64.0)(sass@1.54.0)(styled-jsx@5.1.7(@babel/core@7.29.6(supports-color@8.1.1))(babel-plugin-macros@3.1.0)(react@18.3.1))(supports-color@8.1.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.111.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.28)(svgo@2.8.4))
+      '@umijs/renderer-react': 4.7.46(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
+      '@umijs/server': 4.7.46(supports-color@8.1.1)
+      '@umijs/test': 4.7.46(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1)
+      '@umijs/utils': 4.7.46
       prettier-plugin-organize-imports: 3.2.4(prettier@2.8.8)(typescript@5.9.3)
       prettier-plugin-packagejson: 2.4.3(prettier@2.8.8)
     transitivePeerDependencies:
