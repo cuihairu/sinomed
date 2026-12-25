@@ -41,7 +41,7 @@
   "author": "",
   "license": "Apache-2.0",
   "dependencies": {
-    "@babel/runtime": "^7.29.19",
+    "@babel/runtime": "^7.29.20",
     "@tarojs/components": "3.6.40",
     "@tarojs/helper": "3.6.40",
     "@tarojs/plugin-platform-weapp": "3.6.40",
@@ -64,7 +64,7 @@
     "@nutui/nutui-react-taro": "^2.7.15"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.19",
+    "@babel/core": "^7.29.21",
     "@tarojs/cli": "3.6.40",
     "@types/react": "^18.0.0",
     "@types/react-dom": "^18.0.0",
@@ -78,7 +78,7 @@
     "postcss": "^8.5.35",
     "@tarojs/webpack5-runner": "3.6.40",
     "@tarojs/taro-loader": "3.6.40",
-    "webpack": "5.113.0",
+    "webpack": "5.114.2",
     "@pmmmwh/react-refresh-webpack-plugin": "^0.6.3",
     "babel-plugin-import": "^1.13.3",
     "babel-preset-taro": "3.6.40",
