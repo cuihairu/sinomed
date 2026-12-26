@@ -14,7 +14,9 @@ updates:
       actions:
         patterns: [ "*" ]
 
-  # 服务端 Maven 依赖
+  # 服务端 Maven 依赖。springdoc/knife4j 一族主版本会跟着 Spring Boot 包结构变动
+  # （knife4j 5.x 经 springdoc 引 Boot 4.x 已迁移的 webmvc WebMvcProperties，
+  # Boot 4.2.x 下 ClassNotFoundException，全量 HttpTest 起不来上下文），一律不自动升。
   - package-ecosystem: maven
     directory: /server
     schedule:
@@ -22,6 +24,12 @@ updates:
     groups:
       maven:
         patterns: [ "*" ]
+        update-types: [ "minor", "patch" ]
+    ignore:
+      - dependency-name: "com.github.xiaoymin:knife4j-openapi3-jakarta-spring-boot-starter"
+        update-types: [ "version-update:semver-major" ]
+      - dependency-name: "org.springframeworkdoc:*"
+        update-types: [ "version-update:semver-major" ]
 
   # 前端三端：小版本/补丁合并成一个 PR；主版本会破坏 Taro/umi 构建，一律不自动升
   - package-ecosystem: npm
